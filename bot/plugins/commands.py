@@ -32,7 +32,7 @@ async def start(bot, update):
                         [
                             InlineKeyboardButton
                                 (
-                                    'Developer', url="https://albinpraveen.ml"
+                                    'Developer', url="https://albinpraveen.com"
                                 )
                         ]
                     ]
@@ -44,7 +44,7 @@ async def start(bot, update):
         return
 
     buttons = [[
-        InlineKeyboardButton('Developers', url='https://albinpraveen.ml'),
+        InlineKeyboardButton('Developers', url='https://albinpraveen.com'),
         InlineKeyboardButton('Source Code 🧾', url ='https://github.com/ALBINPRAVEEN/Filter-Bot')
     ],[
         InlineKeyboardButton('Support 🛠', url='https://t.me/musicwithalby')

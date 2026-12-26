@@ -1608,7 +1608,7 @@ async def cb_about(bot, update: CallbackQuery):
         [
             InlineKeyboardButton
                 (
-                    "My Dev ⚡", url="https://albinpraveen.ml"
+                    "My Dev ⚡", url="https://albinpraveen.com"
                 ),
                 
             InlineKeyboardButton
@@ -1639,7 +1639,7 @@ async def callback_data(bot, update: CallbackQuery):
 
     if query_data == "start":
         buttons = [[
-            InlineKeyboardButton('My Dev 👨‍🔬', url='https://albinpraveen.ml'),
+            InlineKeyboardButton('My Dev 👨‍🔬', url='https://albinpraveen.com'),
             InlineKeyboardButton('Source Code 🧾', url ='https://github.com/ALBINPRAVEEN/Filter-Bot')
         ],[
             InlineKeyboardButton('Support 🛠', url='https://t.me/musicwithalby')
